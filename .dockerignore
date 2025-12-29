@@ -1,0 +1,25 @@
+# 1. Ignore Data Files
+# Critical: Exclude large raw and processed datasets to reduce build context and image size.
+data/raw/
+data/processed/
+
+# 2. Ignore Notebooks
+# Jupyter notebooks are for experimentation and are not needed in the production image.
+notebooks/
+
+# 3. Ignore Version Control System
+.git
+.gitignore
+
+# 4. Ignore Python Cache Files
+__pycache__
+*.pyc
+
+# 5. Ignore Virtual Environments
+# Exclude local virtual environment directories to avoid conflicts with the container environment.
+env/
+venv/
+.env
+
+# 6. Ignore IDE Configurations
+.vscode/

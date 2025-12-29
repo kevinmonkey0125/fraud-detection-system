@@ -1,0 +1,25 @@
+# 1. Ignore Data Files (Crucial: Avoid uploading large raw datasets)
+data/
+*.csv
+
+# 2. Ignore Python Cache (Bytecode files)
+__pycache__/
+*.pyc
+
+# 3. Ignore Virtual Environments (Local environments should not be shared)
+env/
+venv/
+.env
+
+# 4. Ignore IDE/Editor Configuration
+.vscode/
+
+# 5. Ignore Large Model Files (Optional)
+# GitHub blocks files larger than 100MB. If your model is small (<100MB), you can comment this out.
+*.pkl
+
+# 6. Ignore Images (Exclude screenshots, plots, or temporary images)
+*.png
+*.jpg
+*.jpeg
+*.svg

@@ -1,0 +1,32 @@
+[
+    {
+        "transaction_id": 3663549,
+        "fraud_probability": 0.9305,
+        "is_fraud": true,
+        "risk_level": "HIGH"
+    },
+    {
+        "transaction_id": 3663550,
+        "fraud_probability": 0.9233,
+        "is_fraud": true,
+        "risk_level": "HIGH"
+    },
+    {
+        "transaction_id": 3663551,
+        "fraud_probability": 0.9363,
+        "is_fraud": true,
+        "risk_level": "HIGH"
+    },
+    {
+        "transaction_id": 3663552,
+        "fraud_probability": 0.9481,
+        "is_fraud": true,
+        "risk_level": "HIGH"
+    },
+    {
+        "transaction_id": 3663553,
+        "fraud_probability": 0.8242,
+        "is_fraud": true,
+        "risk_level": "HIGH"
+    }
+]
